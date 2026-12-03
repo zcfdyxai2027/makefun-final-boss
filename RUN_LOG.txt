@@ -1,0 +1,16 @@
+make.fun Bounty Verification Log — Name the Final Boss
+Date: 2026-12-03
+Bounty: https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d
+
+Command: python3 main.py
+Run 1 stdout: Kaethrazul
+Run 1 bytes:  11
+Run 1 SHA-256: eea7632f68384caa04ffbbf60271461b72e22a809d44490a7f2b903ce354a0a0
+
+Run 2 stdout: Kaethrazul
+Run 2 bytes:  11
+Run 2 SHA-256: eea7632f68384caa04ffbbf60271461b72e22a809d44490a7f2b903ce354a0a0
+
+Byte-identical: YES
+Dependencies: Python standard library only (zero third-party packages, zero network calls)
+Originality check: Exact web search for "Kaethrazul" returned 0 matches
